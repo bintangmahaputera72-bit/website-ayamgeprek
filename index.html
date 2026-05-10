@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ayam Geprek Nusantara</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        /* Memusatkan seluruh konten di tengah layar */
+        .hero {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            text-align: center;
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.8)), 
+                        url('https://images.unsplash.com/photo-1504674900247-0877df9cc836?q=80&w=1600&auto=format&fit=crop');
+            background-size: cover;
+            background-position: center;
+        }
+
+        .hero-content h1 {
+            font-size: 4rem;
+            color: #ffcc70;
+            margin-bottom: 1rem;
+            text-shadow: 0 0 20px rgba(255, 152, 0, 0.8);
+        }
+
+        .hero-content p {
+            font-size: 1.5rem;
+            max-width: 700px;
+            margin: 0 auto 2.5rem;
+            color: #ddd;
+        }
+
+        /* Tombol Login Utama yang Menarik */
+        .login-center-btn {
+            background: linear-gradient(45deg, #ff5722, #ff9800);
+            color: white;
+            padding: 18px 60px;
+            font-size: 1.5rem;
+            font-weight: bold;
+            text-transform: uppercase;
+            text-decoration: none;
+            border-radius: 50px;
+            border: 2px solid rgba(255, 255, 255, 0.3);
+            box-shadow: 0 10px 25px rgba(255, 87, 34, 0.5);
+            transition: 0.4s;
+            display: inline-block;
+        }
+
+        .login-center-btn:hover {
+            transform: translateY(-10px) scale(1.05);
+            box-shadow: 0 15px 40px rgba(255, 87, 34, 0.7);
+            filter: brightness(1.1);
+        }
+
+        /* Navbar Sederhana Tanpa Link Tambahan */
+        .navbar {
+            display: flex;
+            justify-content: center;
+            padding: 20px;
+            background: rgba(20, 20, 20, 0.7);
+            backdrop-filter: blur(10px);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 999;
+        }
+
+        .logo {
+            font-size: 28px;
+            font-weight: bold;
+            color: #ffcc70;
+        }
+    </style>
+</head>
+<body>
+
+<div class="navbar">
+    <div class="logo">🐔 Ayam Geprek Bintang</div>
+</div>
+
+<section class="hero" id="home">
+    <div class="hero-content">
+        <h1>Selamat Datang 🔥</h1>
+        <p>
+         Silahkan Login. 
+            
+        </p>
+
+        <a href="login.html" class="login-center-btn">
+            Login
+        </a>
+    </div>
+</section>
+
+</body>
+</html>

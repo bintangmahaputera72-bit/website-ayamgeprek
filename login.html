@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Ayam Geprek</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="hero">
+    <div class="card" style="width:400px; text-align: center;">
+        <h1 style="font-size:40px; margin-bottom: 20px;">🐔 LOGIN</h1>
+
+        <input type="text" id="username" placeholder="Username">
+        <input type="password" id="password" placeholder="Password">
+
+        <select id="role">
+            <option value="admin">Admin</option>
+            <option value="penjual">Penjual</option>
+            <option value="pelanggan">Pelanggan</option>
+        </select>
+
+        <br><br>
+
+        <button class="btn btn-primary" style="width:100%;" onclick="login()">
+            Login
+        </button>
+    </div>
+</div>
+
+<script src="js/auth.js"></script>
+
+</body>
+</html>
